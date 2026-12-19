@@ -1,0 +1,25 @@
+{
+  "consecutiveFrameChangeDegrees": {
+    "median": 3.6571556232209903,
+    "p75": 6.334825635894186,
+    "p90": 9.399603421201343
+  },
+  "withinWindowSpreadDegrees": {
+    "median": 6.744491985129445,
+    "p75": 10.432931607256998,
+    "p90": 13.869869117351149
+  },
+  "shoulderWidthMetres": {
+    "p10": 0.3456835257641707,
+    "median": 0.36943538000018006,
+    "p90": 0.39694256507964953
+  },
+  "nearestOpponentWithin5m": 509,
+  "facingToNearestOpponent": {
+    "under30": 78,
+    "30to60": 89,
+    "60to120": 160,
+    "over120": 182
+  },
+  "within2m": 95
+}

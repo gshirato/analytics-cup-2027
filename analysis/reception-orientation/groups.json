@@ -1,0 +1,155 @@
+{
+  "note": "Exploratory after the lock; groups include two seconds after t0.",
+  "savedEvents": 704,
+  "joined": 684,
+  "forward": 160,
+  "groups": [
+    {
+      "group": 1,
+      "name": "Early turn & hold",
+      "n": 124,
+      "forward": 27,
+      "facing_quartiles": [
+        17.698857981655607,
+        41.6545332750904,
+        77.74171353477279
+      ],
+      "opponent_distance_median": 7.549363637692117,
+      "one_touch": 10,
+      "representatives": [
+        "1996435:8_932:receiver",
+        "1925299:8_352:receiver",
+        "1996435:8_892:receiver",
+        "1925299:8_105:receiver",
+        "1925299:8_1049:receiver",
+        "1996435:8_924:receiver"
+      ]
+    },
+    {
+      "group": 5,
+      "name": "Delayed turn",
+      "n": 46,
+      "forward": 4,
+      "facing_quartiles": [
+        21.282307052200622,
+        80.7841295192228,
+        150.49481042431742
+      ],
+      "opponent_distance_median": 4.856529884405971,
+      "one_touch": 20,
+      "representatives": [
+        "1925299:8_237:receiver",
+        "1925299:8_14:receiver",
+        "1925299:8_56:receiver",
+        "1996435:8_64:receiver",
+        "1996435:8_639:receiver",
+        "1996435:8_702:receiver"
+      ]
+    },
+    {
+      "group": 0,
+      "name": "Gradual turn",
+      "n": 132,
+      "forward": 34,
+      "facing_quartiles": [
+        21.024776413921415,
+        43.69287362532349,
+        82.75021444170201
+      ],
+      "opponent_distance_median": 6.915972982572577,
+      "one_touch": 40,
+      "representatives": [
+        "1996435:8_553:receiver",
+        "1996435:8_349:receiver",
+        "1996435:8_262:receiver",
+        "1925299:8_765:receiver",
+        "1925299:8_557:receiver",
+        "1996435:8_774:receiver"
+      ]
+    },
+    {
+      "group": 4,
+      "name": "Head realignment",
+      "n": 95,
+      "forward": 23,
+      "facing_quartiles": [
+        19.13432778802381,
+        48.706790790135045,
+        74.23614471894118
+      ],
+      "opponent_distance_median": 6.452507109643502,
+      "one_touch": 19,
+      "representatives": [
+        "1996435:8_945:receiver",
+        "1925299:8_483:receiver",
+        "1996435:8_796:receiver",
+        "1996435:8_984:receiver",
+        "1925299:8_623:receiver",
+        "1925299:8_712:receiver"
+      ]
+    },
+    {
+      "group": 2,
+      "name": "Continuous turn",
+      "n": 157,
+      "forward": 46,
+      "facing_quartiles": [
+        21.724107674478617,
+        45.03673549612374,
+        76.3970229436342
+      ],
+      "opponent_distance_median": 7.284000274574406,
+      "one_touch": 21,
+      "representatives": [
+        "1925299:8_193:receiver",
+        "1925299:8_59:receiver",
+        "1925299:8_79:receiver",
+        "1925299:8_696:receiver",
+        "1996435:8_204:receiver",
+        "1925299:8_505:receiver"
+      ]
+    },
+    {
+      "group": 6,
+      "name": "Large continuous turn",
+      "n": 36,
+      "forward": 10,
+      "facing_quartiles": [
+        80.77486442061554,
+        117.81044614104283,
+        155.5798067561875
+      ],
+      "opponent_distance_median": 6.49000177850807,
+      "one_touch": 4,
+      "representatives": [
+        "1996435:8_253:receiver",
+        "1996435:8_908:receiver",
+        "1925299:8_904:receiver",
+        "1996435:8_198:receiver",
+        "1925299:8_741:receiver",
+        "1925299:8_1011:receiver"
+      ]
+    },
+    {
+      "group": 3,
+      "name": "Quick large turn",
+      "n": 94,
+      "forward": 16,
+      "facing_quartiles": [
+        73.80605567499484,
+        104.24463257149989,
+        142.32327288853793
+      ],
+      "opponent_distance_median": 4.822702139979187,
+      "one_touch": 32,
+      "representatives": [
+        "1996435:8_716:receiver",
+        "1996435:8_297:receiver",
+        "1925299:8_433:receiver",
+        "1996435:8_798:receiver",
+        "1925299:8_818:receiver",
+        "1996435:8_998:receiver"
+      ]
+    }
+  ]
+}

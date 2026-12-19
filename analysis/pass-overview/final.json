@@ -1,0 +1,17 @@
+{
+  "receptions": 12709,
+  "shotByReceptionThird": {
+    "attacking_third": {
+      "k": 693,
+      "n": 2855
+    },
+    "defensive_third": {
+      "k": 25,
+      "n": 3637
+    },
+    "middle_third": {
+      "k": 255,
+      "n": 6217
+    }
+  }
+}

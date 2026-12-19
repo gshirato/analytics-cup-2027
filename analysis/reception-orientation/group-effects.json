@@ -1,0 +1,159 @@
+{
+  "note": "Exploratory, added 2026-12-19, after the lock: forward-pass share by movement group, raw and adjusted.",
+  "n": 684,
+  "forward": 160,
+  "groups": [
+    {
+      "group": 0,
+      "name": "Gradual turn",
+      "n": 132,
+      "forward": 34,
+      "raw": 0.25757575757575757,
+      "raw_interval": [
+        0.17796139359698682,
+        0.33847107438016527
+      ],
+      "adjusted": 0.226338426379454,
+      "adjusted_interval": [
+        0.16023243227882636,
+        0.290101899446012
+      ]
+    },
+    {
+      "group": 1,
+      "name": "Early turn & hold",
+      "n": 124,
+      "forward": 27,
+      "raw": 0.21774193548387097,
+      "raw_interval": [
+        0.14285714285714285,
+        0.3025337407690348
+      ],
+      "adjusted": 0.1984817749295495,
+      "adjusted_interval": [
+        0.12991580846951123,
+        0.274169347775316
+      ]
+    },
+    {
+      "group": 2,
+      "name": "Continuous turn",
+      "n": 157,
+      "forward": 46,
+      "raw": 0.2929936305732484,
+      "raw_interval": [
+        0.22979748964803312,
+        0.3643520549948807
+      ],
+      "adjusted": 0.27749542158822804,
+      "adjusted_interval": [
+        0.21985696611275723,
+        0.33656726577894774
+      ]
+    },
+    {
+      "group": 3,
+      "name": "Quick large turn",
+      "n": 94,
+      "forward": 16,
+      "raw": 0.1702127659574468,
+      "raw_interval": [
+        0.09411764705882353,
+        0.25
+      ],
+      "adjusted": 0.20169284313131694,
+      "adjusted_interval": [
+        0.11837740355324664,
+        0.28613479002289965
+      ]
+    },
+    {
+      "group": 4,
+      "name": "Head realignment",
+      "n": 95,
+      "forward": 23,
+      "raw": 0.24210526315789474,
+      "raw_interval": [
+        0.16345663265306123,
+        0.3291177832664402
+      ],
+      "adjusted": 0.2691212860247687,
+      "adjusted_interval": [
+        0.19051683897905672,
+        0.3645897895041003
+      ]
+    },
+    {
+      "group": 5,
+      "name": "Delayed turn",
+      "n": 46,
+      "forward": 4,
+      "raw": 0.08695652173913043,
+      "raw_interval": [
+        0.020833333333333332,
+        0.17647058823529413
+      ],
+      "adjusted": 0.1194262337716578,
+      "adjusted_interval": [
+        0.03608868571668083,
+        0.22679505141005143
+      ]
+    },
+    {
+      "group": 6,
+      "name": "Large continuous turn",
+      "n": 36,
+      "forward": 10,
+      "raw": 0.2777777777777778,
+      "raw_interval": [
+        0.125,
+        0.45168621700879724
+      ],
+      "adjusted": 0.2924623329659504,
+      "adjusted_interval": [
+        0.1347060190779209,
+        0.4507525766271659
+      ]
+    }
+  ],
+  "contrast": {
+    "groups": [
+      "Continuous turn",
+      "Delayed turn"
+    ],
+    "adjustedDifference": 0.15806918781657026,
+    "interval": [
+      0.03789641400284732,
+      0.26394531296341056
+    ]
+  },
+  "prediction": {
+    "label": "situation_vs_situation_plus_group",
+    "n": 684,
+    "forward": 160,
+    "log_loss_base": 0.5185027370363752,
+    "log_loss_pose": 0.5282953372050408,
+    "difference": 0.009792600168665696,
+    "interval": [
+      -0.0004094022546755116,
+      0.020586197895981553
+    ],
+    "brier_base": 0.17047308056571905,
+    "brier_pose": 0.17316607386301142,
+    "auc_base": 0.6710400763358779,
+    "auc_pose": 0.6594584923664122,
+    "half_differences": {
+      "1925299:1": 0.006427513407072842,
+      "1925299:2": 0.006770024777417506,
+      "1996435:1": 0.003119791397186365,
+      "1996435:2": 0.024542529726071877
+    },
+    "halves_improved": 0,
+    "match_differences": {
+      "1925299": 0.0039024113249212554,
+      "1996435": 0.031154155798910337
+    },
+    "matches_improved": 0,
+    "supported": false
+  }
+}

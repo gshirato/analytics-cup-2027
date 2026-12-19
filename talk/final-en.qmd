@@ -1,0 +1,216 @@
+---
+pagetitle: "Understanding successful passes using pose data"
+lang: en
+format:
+  revealjs:
+    theme: [default, final-en.scss]
+    embed-resources: true
+    slide-number: c
+    logo: assets/marks-dark.png
+    footer: "[Analytics Cup 2.0]{.cup-f}[Understanding successful passes using pose data]{.title-f}"
+    transition: none
+    center: false
+    width: 1280
+    height: 720
+    margin: 0.05
+    controls: false
+    progress: false
+    menu: false
+    hash: true
+    include-after-body: pose-digits.html
+---
+
+## {.cover background-color="#111211"}
+
+::: {.brand}
+![](assets/skillcorner-mark.png){.mark} ![](assets/pysport-mark.png){.mark} [Analytics Cup 2.0]{.cup}
+:::
+
+[Understanding successful passes using pose data]{.cover-title}
+
+[Applying a Visual Analytics approach]{.cover-sub}
+
+[Gota Shirato]{.author}
+
+::: {.notes}
+Title.
+:::
+
+## [Research question]{.kicker} Once we know where a player receives, how they move and who is near, does [the body]{.hl} tell us whether the next pass goes forward? {.question}
+
+::: {.layers}
+::: {.layer}
+![](../analysis/pass-overview/figures/reception-shot-en.png)
+
+[Event data]{.src}
+
+[what happened next]{.what}
+:::
+::: {.layer}
+![](assets/layer-tracking.png)
+
+[Tracking data]{.src}
+
+[where it was received]{.what}
+:::
+::: {.layer .accent}
+![](assets/layer-pose.png)
+
+[Pose data]{.src}
+
+[how the body was set]{.what}
+:::
+:::
+
+[→ Success here: the receiver's next pass goes forward, within 45° of the attacking direction]{.define}
+
+::: {.notes}
+Question and the three data layers.
+:::
+
+## Coaches know the game.<br>[Visual analytics]{.hl} lets them test what they know. {.statement background-color="#111211"}
+
+```{=html}
+<div class="va">
+  <div class="va-part"><span class="va-name">Coach</span><span class="va-what">knows the game<br>asks, judges</span></div>
+  <div class="va-link"></div>
+  <div class="va-part"><span class="va-name hl">Interactive charts</span><span class="va-what">show, filter, link</span></div>
+  <div class="va-link"></div>
+  <div class="va-part"><span class="va-name">Computer</span><span class="va-what">counts every reception<br>runs the tests</span></div>
+</div>
+```
+
+[Visual analytics: "the science of analytical reasoning facilitated by interactive visual interfaces" (Thomas and Cook 2005)]{.flow}
+
+## [The approach]{.kicker} Five steps, [each with one job]{.hl}
+
+```{=html}
+<div class="steps">
+  <div class="step"><img src="assets/step-overview.png" alt=""><span class="node"></span><span class="num">1</span><span class="name">Overview</span><span class="task">see all 20 matches</span></div>
+  <div class="step"><img src="assets/step-zoom.png" alt=""><span class="node"></span><span class="num">2</span><span class="name">Zoom and filter</span><span class="task">keep the cases that matter</span></div>
+  <div class="step"><img src="assets/step-details.png" alt=""><span class="node"></span><span class="num">3</span><span class="name">Details on demand</span><span class="task">open one reception</span></div>
+  <div class="step"><img src="assets/step-verify.png" alt=""><span class="node"></span><span class="num">4</span><span class="name">Verify</span><span class="task">link views, then test</span></div>
+  <div class="step"><img src="assets/step-group.png" alt=""><span class="node"></span><span class="num">5</span><span class="name">Pattern discovery</span><span class="task">find ways of turning</span></div>
+</div>
+```
+
+## [[1]{.n} Overview]{.kicker} Boring fact: receptions [near the opponent's goal]{.hl} are followed by a shot more often
+
+![](../analysis/pass-overview/figures/reception-shot-en.png){.chart}
+
+[20 A-League matches]{.source}
+
+## [[2]{.n} Zoom and filter]{.kicker} Under pressure, or after a pass from behind, [fewer receptions go forward]{.hl}
+
+![](../analysis/pass-overview/figures/conditions-dots-en.png){.chart .wide}
+
+[20 A-League matches]{.source}
+
+## [[3]{.n} Details on demand]{.kicker} Dots show where. [Pose shows how the body is set.]{.hl}
+
+```{=html}
+<video class="chart wide" data-autoplay loop muted playsinline src="../analysis/reception-orientation/figures/progression-clip-en.mp4"></video>
+```
+
+
+## [[3]{.n} Details on demand]{.kicker} Facing the opponent's goal goes with [more forward passes]{.hl}
+
+![](../analysis/reception-orientation/figures/forward-by-facing-source-en.png){.chart .short}
+
+[1,180 receptions, 2 matches with pose data]{.source}
+
+## [[4]{.n} Verify]{.kicker} Linked views: select a goal-side opponent within 2 m, and the same receivers mostly faced their own goal; [6 of 54 (11%) played forward]{.hl}
+
+```{=html}
+<video class="chart wide" data-autoplay loop muted playsinline src="../analysis/reception-orientation/figures/coordinated-views-en.mp4"></video>
+```
+
+
+## [[4]{.n} Verify]{.kicker} With position, movement and nearby opponents known, body facing [did not reliably improve]{.hl} the prediction of a forward pass {.statement background-color="#111211"}
+
+[Test written in advance, 1,362 receptions]{.flow}
+
+## [[5]{.n} Pattern discovery]{.kicker} [Continuous turns]{.hl} played forward most often (29%), delayed turns least (9%)
+
+```{=html}
+<video class="chart wide" data-autoplay loop muted playsinline src="../analysis/reception-orientation/figures/pattern-clip-en.mp4"></video>
+```
+
+[684 receptions, 2 matches with pose data]{.source}
+
+
+## [[5]{.n} Pattern discovery]{.kicker} Allowing for the situation, [continuous turns still played forward more often]{.hl} than delayed turns
+
+![](../analysis/reception-orientation/figures/group-effects-en.png){.chart .short}
+
+[Turn type did not improve the prediction. Exploratory; turns include up to 2 s after the reception; 684 receptions, 95% intervals]{.source}
+
+## [[5]{.n} Pattern discovery]{.kicker} [Similar scenes]{.hl}, three ways of turning
+
+```{=html}
+<video class="chart scenes" data-autoplay loop muted playsinline src="../analysis/reception-orientation/figures/group-scenes-en.mp4"></video>
+```
+
+
+## [Conclusion]{.kicker} What [pose data]{.hl} adds {.question}
+
+::: {.layers .adds}
+::: {.layer}
+![](assets/adds-measure.png)
+
+[Measure]{.src}
+
+[how the body is set, which dots cannot show]{.what}
+:::
+::: {.layer}
+![](assets/adds-patterns.png)
+
+[Find patterns]{.src}
+
+[ways of receiving, grouped from movement, for coaches to review]{.what}
+:::
+::: {.layer}
+![](assets/adds-test.png)
+
+[Test advice]{.src}
+
+[facing forward went with forward passes, but did not reliably improve the prediction]{.what}
+:::
+:::
+
+## [Conclusion]{.kicker} Coaches' questions become charts, and [each chart gives the next question]{.hl}
+
+```{=html}
+<div class="loop-wrap">
+<svg class="loop" viewBox="-110 0 760 520" xmlns="http://www.w3.org/2000/svg">
+<defs><linearGradient id="arc" x1="0" x2="1"><stop offset="0" stop-color="#3cf06e"/><stop offset="1" stop-color="#b5f26a"/></linearGradient>
+<marker id="head" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2fbf5c"/></marker></defs>
+<circle cx="300" cy="255" r="185" fill="none" stroke="#e4e3dd" stroke-width="2"/>
+<text x="300" y="249" class="centre">Visual</text><text x="300" y="289" class="centre">analytics</text>
+<g class="fragment" data-fragment-index="0"><circle cx="300.0" cy="70.0" r="15" class="node"/><text x="300.0" y="40.0" text-anchor="middle" class="label">Coach's question</text></g>
+<path class="fragment arc" data-fragment-index="1" d="M 341.6 74.7 A 185 185 0 0 1 480.3 213.4" fill="none" stroke="url(#arc)" stroke-width="7" stroke-linecap="round" marker-end="url(#head)"/>
+<g class="fragment" data-fragment-index="2"><circle cx="485.0" cy="255.0" r="15" class="node"/><text x="515.0" y="266.0" text-anchor="start" class="label">Chart</text></g>
+<path class="fragment arc" data-fragment-index="3" d="M 480.3 296.6 A 185 185 0 0 1 341.6 435.3" fill="none" stroke="url(#arc)" stroke-width="7" stroke-linecap="round" marker-end="url(#head)"/>
+<g class="fragment" data-fragment-index="4"><circle cx="300.0" cy="440.0" r="15" class="node"/><text x="300.0" y="492.0" text-anchor="middle" class="label">Pattern</text></g>
+<path class="fragment arc" data-fragment-index="5" d="M 258.4 435.3 A 185 185 0 0 1 119.7 296.6" fill="none" stroke="url(#arc)" stroke-width="7" stroke-linecap="round" marker-end="url(#head)"/>
+<g class="fragment" data-fragment-index="6"><circle cx="115.0" cy="255.0" r="15" class="node"/><text x="85.0" y="266.0" text-anchor="end" class="label">Next question</text></g>
+<path class="fragment arc" data-fragment-index="7" d="M 119.7 213.4 A 185 185 0 0 1 258.4 74.7" fill="none" stroke="url(#arc)" stroke-width="7" stroke-linecap="round" marker-end="url(#head)"/>
+</svg>
+<div class="takeaway fragment" data-fragment-index="8">
+<p class="big">The same loop</p>
+<p>works with any data, in any club</p>
+<p>and is a way to teach analysis</p>
+</div>
+</div>
+```
+
+## References {.refs}
+
+- Thomas JJ, Cook KA (eds) (2005) *Illuminating the Path: The Research and Development Agenda for Visual Analytics*. IEEE.
+- Keim D et al. (2008) Visual analytics: definition, process, and challenges. *Information Visualization*, LNCS 4950, 154–175.
+- Shneiderman B (1996) The eyes have it: a task by data type taxonomy for information visualizations. *IEEE Symposium on Visual Languages*.
+- Roberts JC (2007) State of the art: coordinated & multiple views in exploratory visualization. *CMV 2007*, 61–71.
+- Andrienko G, Andrienko N, Slingsby A. *INM433 Visual Analytics*, lecture materials. City, University of London.
+- Muxworthy S (2021) Top tips for receiving the ball. The FA Boot Room.
+- Arbués-Sangüesa A et al. (2021) Towards soccer pass feasibility maps: the role of players' orientation. *J Sports Sci* 39(24).
+- SkillCorner Open Data, A-League 2024/25. Dynamic Events: 20 matches. Pose data: Brisbane Roar v Perth Glory, Sydney FC v Adelaide United.

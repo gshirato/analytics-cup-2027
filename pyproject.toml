@@ -1,0 +1,10 @@
+[project]
+name = "pose-facing"
+version = "0.1.0"
+description = "Understanding successful passes using pose data: a visual analytics approach on SkillCorner open data"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy==2.5.3", "pandas==3.0.6", "scipy==1.18.1", "scikit-learn==1.9.0", "matplotlib==3.11.2"]
+
+[tool.rye]
+managed = true
+virtual = true

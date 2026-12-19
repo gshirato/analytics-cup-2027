@@ -1,0 +1,81 @@
+{
+  "receptions": 1470,
+  "byMatch": {
+    "1925299": 758,
+    "1996435": 712
+  },
+  "exclusions": {
+    "eligible": 1362,
+    "end_type_clearance": 6,
+    "end_type_foul_suffered": 14,
+    "end_type_shot": 39,
+    "end_type_unknown": 4,
+    "pass_target_missing": 2,
+    "received_pass_missing": 3,
+    "receiver_not_detected": 3,
+    "shoulders_missing": 37
+  },
+  "eligible": 1362,
+  "eligibleByMatchPeriod": {
+    "1925299:1": 353,
+    "1925299:2": 345,
+    "1996435:1": 374,
+    "1996435:2": 290
+  },
+  "eligiblePlayers": 60,
+  "eligibleEndType": {
+    "pass": 1283,
+    "possession_loss": 79
+  },
+  "eligibleOneTouch": {
+    "False": 1080,
+    "True": 282
+  },
+  "eligiblePhase": {
+    "build_up": 232,
+    "chaotic": 39,
+    "create": 571,
+    "direct": 29,
+    "disruption": 6,
+    "finish": 439,
+    "quick_break": 17,
+    "set_play": 12,
+    "transition": 17
+  },
+  "blocks": 42,
+  "missingBaseline": {
+    "x": 0,
+    "abs_y": 0,
+    "speed": 0,
+    "move_cos": 0,
+    "move_abs_sin": 0,
+    "received_distance": 0,
+    "received_cos": 0,
+    "received_abs_sin": 0,
+    "opponent_distance": 0,
+    "opponent_cos": 0,
+    "teammates_ahead": 0
+  },
+  "facingBands": {
+    "(-0.001, 60.0]": 750,
+    "(120.0, 180.0]": 257,
+    "(60.0, 120.0]": 355
+  },
+  "facingEarlyAvailable": 1340,
+  "facingFarAvailable": 1276,
+  "facingAltAvailable": 417,
+  "nearestOpponentDetected": {
+    "False": 6,
+    "True": 1356
+  },
+  "engagementRecorded": {
+    "False": 354,
+    "True": 1008
+  },
+  "forwardDefinitionCheck": {
+    "successfulPassesWithProviderDirection": 1103,
+    "agreement": 0.927470534904805,
+    "computedForward": 248,
+    "providerForward": 268
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "lockedAt": "2026-11-26",
+  "note": "Locked before any success-by-stance result was computed. Opponent definition chosen from counts only.",
+  "files": {
+    "PROTOCOL.md": "4d3239172fe3c36648e274a9b369c74278e2c551b0dba710f988e92b3783dd06",
+    "possession_frames.py": "822813c510c665c4dd68c1d48e0d510b64ba459331baf6f27def43aa5698a9f3",
+    "stance.py": "9731413e2b87d59d3bda2768f3a1d21b35e4e11f138dbc812ef583aa4bea756b",
+    "counts.py": "686b5cf892129d828ac30a07fc66ec7ed7ae0e3a7bd4155c486936b50ecacdde",
+    "compare.py": "e8c888881bad01372e5b3315ed7c92a5bf9a0cb22d469d52188230d05f024c8a",
+    "test_stance.py": "154c0603a98540ed6245d6be1d91d25d1cf81db760882258ee3efab3023a22cf",
+    "test_compare.py": "fc8b50fd3c78cf1bea0d212b392224b84b6feccfcde806fdbb8a7ff03ff282ce",
+    "counts.json": "742d654a84a7ea2cd5061ed97f43527aeb0f5b0cf9eddd952676607c80f5a018",
+    "cache/possessions.csv": "27d88a7ee67a9097aafbd0ce5ec855143f08441e10b8543ce1d430dbb32702d3"
+  }
+}

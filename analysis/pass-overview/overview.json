@@ -1,0 +1,431 @@
+{
+  "matches": 20,
+  "passes": {
+    "k": 868,
+    "n": 16072
+  },
+  "shotByThird": {
+    "defensive_third": {
+      "k": 22,
+      "n": 4857
+    },
+    "middle_third": {
+      "k": 256,
+      "n": 7847
+    },
+    "attacking_third": {
+      "k": 590,
+      "n": 3368
+    }
+  },
+  "middleThirdShot": {
+    "lineBreak": {
+      "k": 74,
+      "n": 1038
+    },
+    "other": {
+      "k": 182,
+      "n": 6809
+    },
+    "completedOther": {
+      "k": 171,
+      "n": 5813
+    }
+  },
+  "lineBreak": {
+    "k": 1765,
+    "n": 16072
+  },
+  "lineBreakForward": {
+    "k": 1326,
+    "n": 1765
+  },
+  "lineBreakByClock": {
+    "0": {
+      "k": 303,
+      "n": 2960
+    },
+    "1": {
+      "k": 261,
+      "n": 2499
+    },
+    "2": {
+      "k": 309,
+      "n": 2647
+    },
+    "3": {
+      "k": 326,
+      "n": 2861
+    },
+    "4": {
+      "k": 285,
+      "n": 2276
+    },
+    "5": {
+      "k": 281,
+      "n": 2829
+    }
+  },
+  "lineBreakByHeld": {
+    "0": {
+      "k": 285,
+      "n": 4387
+    },
+    "1": {
+      "k": 391,
+      "n": 2935
+    },
+    "2": {
+      "k": 627,
+      "n": 4507
+    },
+    "3": {
+      "k": 224,
+      "n": 1956
+    },
+    "4": {
+      "k": 182,
+      "n": 1615
+    },
+    "5": {
+      "k": 56,
+      "n": 672
+    }
+  },
+  "lineBreakByPosition": {
+    "AM": {
+      "k": 30,
+      "n": 515
+    },
+    "CB": {
+      "k": 704,
+      "n": 4608
+    },
+    "CF": {
+      "k": 43,
+      "n": 1344
+    },
+    "DM": {
+      "k": 161,
+      "n": 1353
+    },
+    "FB": {
+      "k": 416,
+      "n": 3280
+    },
+    "GK": {
+      "k": 95,
+      "n": 886
+    },
+    "W": {
+      "k": 91,
+      "n": 1856
+    },
+    "WM": {
+      "k": 225,
+      "n": 2230
+    }
+  },
+  "players": [
+    {
+      "position": "FB",
+      "k": 41,
+      "n": 234
+    },
+    {
+      "position": "CB",
+      "k": 30,
+      "n": 127
+    },
+    {
+      "position": "CB",
+      "k": 39,
+      "n": 251
+    },
+    {
+      "position": "CB",
+      "k": 36,
+      "n": 190
+    },
+    {
+      "position": "W",
+      "k": 8,
+      "n": 124
+    },
+    {
+      "position": "FB",
+      "k": 17,
+      "n": 192
+    },
+    {
+      "position": "WM",
+      "k": 8,
+      "n": 158
+    },
+    {
+      "position": "WM",
+      "k": 16,
+      "n": 161
+    },
+    {
+      "position": "FB",
+      "k": 18,
+      "n": 158
+    },
+    {
+      "position": "CB",
+      "k": 39,
+      "n": 187
+    },
+    {
+      "position": "CB",
+      "k": 18,
+      "n": 154
+    },
+    {
+      "position": "CB",
+      "k": 38,
+      "n": 256
+    },
+    {
+      "position": "CF",
+      "k": 8,
+      "n": 184
+    },
+    {
+      "position": "CB",
+      "k": 20,
+      "n": 153
+    },
+    {
+      "position": "WM",
+      "k": 51,
+      "n": 208
+    },
+    {
+      "position": "CB",
+      "k": 23,
+      "n": 103
+    },
+    {
+      "position": "FB",
+      "k": 7,
+      "n": 133
+    },
+    {
+      "position": "FB",
+      "k": 7,
+      "n": 106
+    },
+    {
+      "position": "CB",
+      "k": 29,
+      "n": 157
+    },
+    {
+      "position": "CB",
+      "k": 30,
+      "n": 243
+    },
+    {
+      "position": "WM",
+      "k": 11,
+      "n": 139
+    },
+    {
+      "position": "CB",
+      "k": 13,
+      "n": 108
+    },
+    {
+      "position": "CB",
+      "k": 17,
+      "n": 143
+    },
+    {
+      "position": "FB",
+      "k": 28,
+      "n": 124
+    },
+    {
+      "position": "CB",
+      "k": 21,
+      "n": 144
+    },
+    {
+      "position": "FB",
+      "k": 30,
+      "n": 277
+    },
+    {
+      "position": "W",
+      "k": 3,
+      "n": 144
+    },
+    {
+      "position": "DM",
+      "k": 18,
+      "n": 143
+    },
+    {
+      "position": "DM",
+      "k": 12,
+      "n": 120
+    },
+    {
+      "position": "GK",
+      "k": 12,
+      "n": 144
+    },
+    {
+      "position": "DM",
+      "k": 15,
+      "n": 100
+    },
+    {
+      "position": "DM",
+      "k": 8,
+      "n": 137
+    },
+    {
+      "position": "WM",
+      "k": 4,
+      "n": 113
+    },
+    {
+      "position": "CB",
+      "k": 7,
+      "n": 129
+    },
+    {
+      "position": "CB",
+      "k": 21,
+      "n": 145
+    },
+    {
+      "position": "GK",
+      "k": 9,
+      "n": 143
+    },
+    {
+      "position": "CB",
+      "k": 37,
+      "n": 183
+    },
+    {
+      "position": "CB",
+      "k": 22,
+      "n": 132
+    },
+    {
+      "position": "CB",
+      "k": 44,
+      "n": 214
+    },
+    {
+      "position": "FB",
+      "k": 23,
+      "n": 148
+    },
+    {
+      "position": "CB",
+      "k": 36,
+      "n": 239
+    },
+    {
+      "position": "CB",
+      "k": 19,
+      "n": 135
+    }
+  ],
+  "receptions": {
+    "forward": {
+      "k": 2768,
+      "n": 12187
+    },
+    "lineBreak": {
+      "k": 1485,
+      "n": 12187
+    }
+  },
+  "forwardReceptionsLineBreak": {
+    "k": 1098,
+    "n": 2768
+  },
+  "receptionsPoseMatches": {
+    "k": 338,
+    "n": 1395
+  },
+  "forwardByPressure": {
+    "no_pressure": {
+      "k": 1132,
+      "n": 4176
+    },
+    "low_pressure": {
+      "k": 625,
+      "n": 2743
+    },
+    "medium_pressure": {
+      "k": 629,
+      "n": 3045
+    },
+    "high_pressure": {
+      "k": 243,
+      "n": 1644
+    },
+    "very_high_pressure": {
+      "k": 9,
+      "n": 243
+    }
+  },
+  "lineBreakByPressure": {
+    "no_pressure": {
+      "k": 688,
+      "n": 4176
+    },
+    "low_pressure": {
+      "k": 420,
+      "n": 2743
+    },
+    "medium_pressure": {
+      "k": 300,
+      "n": 3045
+    },
+    "high_pressure": {
+      "k": 54,
+      "n": 1644
+    },
+    "very_high_pressure": {
+      "k": 1,
+      "n": 243
+    }
+  },
+  "forwardByReceived": {
+    "from_ahead": {
+      "k": 670,
+      "n": 2379
+    },
+    "from_side": {
+      "k": 1791,
+      "n": 6879
+    },
+    "from_behind": {
+      "k": 275,
+      "n": 2853
+    }
+  },
+  "lineBreakByReceived": {
+    "from_ahead": {
+      "k": 248,
+      "n": 2379
+    },
+    "from_side": {
+      "k": 1062,
+      "n": 6879
+    },
+    "from_behind": {
+      "k": 169,
+      "n": 2853
+    }
+  }
+}

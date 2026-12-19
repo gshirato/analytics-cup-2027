@@ -1,0 +1,51 @@
+<script>
+// Page numbers drawn like pose data: seven-segment digits whose segments are bones and whose corners are joints.
+(function () {
+  const JOINTS = { tl: [0, 0], tr: [1, 0], ml: [0, 1], mr: [1, 1], bl: [0, 2], br: [1, 2] };
+  const BONES = { a: ['tl', 'tr'], b: ['tr', 'mr'], c: ['mr', 'br'], d: ['bl', 'br'], e: ['ml', 'bl'], f: ['tl', 'ml'], g: ['ml', 'mr'] };
+  const DIGITS = { 0: 'abcdef', 1: 'bc', 2: 'abged', 3: 'abgcd', 4: 'fgbc', 5: 'afgcd', 6: 'afgedc', 7: 'abc', 8: 'abcdefg', 9: 'abcdfg' };
+  const W = 12, H = 12, GAP = 11, PAD = 3;
+
+  function svg(number) {
+    const digits = String(number).split('');
+    const width = PAD * 2 + digits.length * W + (digits.length - 1) * GAP;
+    const height = PAD * 2 + 2 * H;
+    let body = '';
+    digits.forEach((digit, i) => {
+      const x0 = PAD + i * (W + GAP);
+      const point = (name) => [x0 + JOINTS[name][0] * W, PAD + JOINTS[name][1] * H];
+      const used = new Set();
+      for (const bone of DIGITS[digit]) {
+        const [p, q] = BONES[bone].map(point);
+        BONES[bone].forEach((j) => used.add(j));
+        body += `<line class="bone" x1="${p[0]}" y1="${p[1]}" x2="${q[0]}" y2="${q[1]}"/>`;
+      }
+      for (const name of used) {
+        const [x, y] = point(name);
+        body += `<circle class="joint" cx="${x}" cy="${y}" r="2.6"/>`;
+      }
+    });
+    return `<svg class="pose-digits" viewBox="0 0 ${width} ${height}" width="${width * 1.2}" height="${height * 1.2}" aria-label="${number}">${body}</svg>`;
+  }
+
+  function update() {
+    const target = document.querySelector('.reveal .slide-number');
+    if (!target) return;
+    const text = target.textContent.trim();
+    if (/^\d+$/.test(text)) target.innerHTML = svg(text);
+  }
+
+  function numbers() {
+    document.querySelectorAll('.pose-num:not([data-drawn])').forEach((el) => {
+      el.innerHTML = svg(el.dataset.n);
+      el.dataset.drawn = '1';
+    });
+  }
+  window.addEventListener('load', numbers);
+  numbers();
+
+  // Reveal rewrites the number on every slide change, so redraw whenever it does.
+  new MutationObserver(update).observe(document.body, { subtree: true, childList: true, characterData: true });
+  window.addEventListener('load', update);
+})();
+</script>

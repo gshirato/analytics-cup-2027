@@ -1,0 +1,76 @@
+{
+  "note": "Exploratory after the lock; the locked analysis uses the shoulder line.",
+  "eligible": 1362,
+  "bothLines": 1362,
+  "absoluteDifferenceDegrees": {
+    "median": 6.751208491852836,
+    "p90": 15.789382689036128
+  },
+  "correlation": 0.9827733450321054,
+  "sameBand": {
+    "k": 1244,
+    "n": 1362
+  },
+  "frameToFrameChangeDegrees": {
+    "shoulders": {
+      "median": 3.5605610366815217,
+      "p90": 6.65041854905175
+    },
+    "hips": {
+      "median": 3.693600845858171,
+      "p90": 6.866839732660252
+    }
+  },
+  "reportedJointErrorCm": {
+    "shoulders": {
+      "median": 5.875,
+      "p90": 8.23
+    },
+    "hips": {
+      "median": 8.98,
+      "p90": 11.46
+    }
+  },
+  "widthMetres": {
+    "shoulders": 0.3697839957593491,
+    "hips": 0.2159975788180093
+  },
+  "forwardByBand": {
+    "shoulders": {
+      "toward_goal_under_60": {
+        "k": 214,
+        "n": 750
+      },
+      "sideways_60_120": {
+        "k": 81,
+        "n": 355
+      },
+      "toward_own_goal_over_120": {
+        "k": 26,
+        "n": 257
+      }
+    },
+    "hips": {
+      "toward_goal_under_60": {
+        "k": 195,
+        "n": 704
+      },
+      "sideways_60_120": {
+        "k": 96,
+        "n": 385
+      },
+      "toward_own_goal_over_120": {
+        "k": 30,
+        "n": 273
+      }
+    }
+  },
+  "auc": {
+    "shoulders": 0.6005458446676901,
+    "hips": 0.5908110162466595
+  },
+  "aucDifferenceHipsMinusShoulders": [
+    -0.019203912318001563,
+    -0.0002633914725328916
+  ]
+}

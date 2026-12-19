@@ -1,0 +1,116 @@
+{
+  "steps": {
+    "all_possessions": 2067,
+    "shorter_than_0.6s": 604,
+    "end_type_not_used": 15,
+    "no_opponent_within_4m": 731,
+    "shoulders_missing": 13,
+    "position_not_detected": 8
+  },
+  "eligible": 696,
+  "byBand": {
+    "squared_up": 74,
+    "half_turned": 212,
+    "back_turned": 410
+  },
+  "byMatchAndBand": {
+    "1925299": {
+      "squared_up": 38,
+      "half_turned": 93,
+      "back_turned": 198
+    },
+    "1996435": {
+      "squared_up": 36,
+      "half_turned": 119,
+      "back_turned": 212
+    }
+  },
+  "goalSideOpponent": {
+    "3m": {
+      "byBand": {
+        "squared_up": 32,
+        "half_turned": 108,
+        "back_turned": 211
+      },
+      "failuresInSquaredUpAndHalfTurnedCombined": 47
+    },
+    "4m": {
+      "byBand": {
+        "squared_up": 65,
+        "half_turned": 186,
+        "back_turned": 294
+      },
+      "failuresInSquaredUpAndHalfTurnedCombined": 70
+    },
+    "5m": {
+      "byBand": {
+        "squared_up": 97,
+        "half_turned": 254,
+        "back_turned": 337
+      },
+      "failuresInSquaredUpAndHalfTurnedCombined": 92
+    },
+    "6m": {
+      "byBand": {
+        "squared_up": 134,
+        "half_turned": 315,
+        "back_turned": 376
+      },
+      "failuresInSquaredUpAndHalfTurnedCombined": 106
+    }
+  },
+  "reach5mFailuresCombined": 92,
+  "playersByBand": {
+    "squared_up": 38,
+    "half_turned": 50,
+    "back_turned": 59
+  },
+  "failuresInSquaredUpAndHalfTurnedCombined": 74,
+  "medianOpponentDistanceByBand": {
+    "squared_up": 2.819476662568995,
+    "half_turned": 2.6144653066864616,
+    "back_turned": 2.1518456190211195
+  },
+  "medianCarrierSpeedByBand": {
+    "squared_up": 1.6009359297643502,
+    "half_turned": 2.5845491321716887,
+    "back_turned": 3.543125958812823
+  },
+  "medianElapsedByBand": {
+    "squared_up": 1.08,
+    "half_turned": 1.44,
+    "back_turned": 1.52
+  },
+  "receptionOnlyByBand": {
+    "squared_up": 57,
+    "half_turned": 166,
+    "back_turned": 289
+  },
+  "reach3mByBand": {
+    "squared_up": 43,
+    "half_turned": 131,
+    "back_turned": 304
+  },
+  "reach5mByBand": {
+    "squared_up": 101,
+    "half_turned": 278,
+    "back_turned": 465
+  },
+  "width20ByBand": {
+    "squared_up": 45,
+    "half_turned": 241,
+    "back_turned": 410
+  },
+  "width40ByBand": {
+    "squared_up": 99,
+    "half_turned": 187,
+    "back_turned": 410
+  },
+  "earlyWindowAvailable": 519,
+  "ballRecorded": 696,
+  "phiQuartiles": [
+    62.765838889926115,
+    99.17666355736458,
+    131.881613056196
+  ]
+}

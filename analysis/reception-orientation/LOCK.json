@@ -1,0 +1,31 @@
+{
+  "lockedAt": "2026-11-19",
+  "note": "Locked before any outcome-by-facing result was computed.",
+  "files": {
+    "PROTOCOL.md": "5b1ea854544a4aa1fe985ee5c563288da154daa570eea2a8b799f613fa0ce7f2",
+    "reception_frames.py": "256766883ad4bde9278fdb148edf337038ec32fedeaacf708e4e80bdb574e040",
+    "features.py": "8d1bb3af8ebe9d72b789fefafe18b5c07f995c87e6dd31685495e43b1c7b946a",
+    "table.py": "d82c9bfafd60dd20e24b1d010d41e551eaf16da439aec579cec6d2fa696f44d4",
+    "audit.py": "17397b0ee6a57cb641486aba2cb8ff64dc0e46f1cefabeb36afa84d8f0308f58",
+    "model.py": "5bd7359d5001af31b0aa350e3c48169055b914998f6c5cd34cf5778eb80c9217",
+    "test_features.py": "c99bdbceba16f223528016d8d8e8d3f6898553998088b007744f4653e6bef653",
+    "test_model.py": "f66e1aeb9dfeffd47be3dacebcb8fc2c8ebb97093578d5ab05e54210c17d2f63",
+    "audit.json": "cfd2d22d536a43aef8cbb5933f32d9d32c33eb7415402155907e9f3d564f45e3",
+    "cache/receptions.csv": "d0e8ebfed32e39685ca34900cfb40ce2fa5fec10b590fccf97cc1644f158a288",
+    "../goal_geometry.py": "5f3ccb4453b4eba9479d5dba3c5579ef222a2b3e7166b7cb88d2c52707fe4e5e"
+  },
+  "sources": {
+    "1925299": {
+      "archive": "0415665098d594fb5681815000f7a6312037788a3237910a9f41bb8de5c336a0",
+      "events": "a84ca873474e1708ea703bcd8db8a19b2c8cc8137a4353880be1976a7db2ecc7",
+      "match": "f4345b32c0fdd7c9990df70050b3a74f57b1992cf762e20f2a4d309bd2fba7d2",
+      "framesRead": 19732
+    },
+    "1996435": {
+      "archive": "64bcab2be9776172d062521d9a97e0e6f391fc9cacb331f9e42a6fe88cf8434b",
+      "events": "379e5bbd90df47d2358a2bfc5b741f7626b934db780ff33d3337a8b1d5efc87c",
+      "match": "f54179645d3c3f308a7094086283277f2a7c99da5f3919302e622cbd82f9d065",
+      "framesRead": 18456
+    }
+  }
+}

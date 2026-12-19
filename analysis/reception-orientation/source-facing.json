@@ -1,0 +1,39 @@
+{
+  "note": "Exploratory, added 2026-12-18; not a PROTOCOL.md criterion.",
+  "receptions": 1180,
+  "bands": [
+    "under 60",
+    "60 to 120",
+    "over 120"
+  ],
+  "forwardByFacing": {
+    "from behind": [
+      {
+        "k": 21,
+        "n": 110
+      },
+      {
+        "k": 15,
+        "n": 94
+      },
+      {
+        "k": 13,
+        "n": 119
+      }
+    ],
+    "other passes": [
+      {
+        "k": 165,
+        "n": 530
+      },
+      {
+        "k": 58,
+        "n": 218
+      },
+      {
+        "k": 11,
+        "n": 109
+      }
+    ]
+  }
+}

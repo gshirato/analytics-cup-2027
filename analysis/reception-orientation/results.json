@@ -1,0 +1,458 @@
+{
+  "seed": 20261119,
+  "bootstrapRepeats": 2000,
+  "primary": {
+    "label": "primary",
+    "n": 1362,
+    "forward": 321,
+    "log_loss_base": 0.4878039379024059,
+    "log_loss_pose": 0.48475704190506785,
+    "difference": -0.0030468959973380463,
+    "interval": [
+      -0.007967566224697816,
+      0.002188874479829048
+    ],
+    "brier_base": 0.16034338489379768,
+    "brier_pose": 0.15857308747034907,
+    "auc_base": 0.712512830641517,
+    "auc_pose": 0.7182645491245236,
+    "half_differences": {
+      "1925299:1": 0.0015746908058416338,
+      "1925299:2": -0.011081282550509244,
+      "1996435:1": 0.0026429104777437235,
+      "1996435:2": -0.006452221522713725
+    },
+    "halves_improved": 2,
+    "match_differences": {
+      "1925299": -0.0037670538891803403,
+      "1996435": -0.0037908498447529566
+    },
+    "matches_improved": 2,
+    "supported": false
+  },
+  "sensitivity": [
+    {
+      "label": "facing_0.6_to_0.3s_before",
+      "n": 1340,
+      "forward": 315,
+      "log_loss_base": 0.48647406495158757,
+      "log_loss_pose": 0.48976384863936084,
+      "difference": 0.003289783687773327,
+      "interval": [
+        -0.00020744352473874573,
+        0.0070673728512810055
+      ],
+      "brier_base": 0.1597356535737445,
+      "brier_pose": 0.16007445976417856,
+      "auc_base": 0.7145706542779714,
+      "auc_pose": 0.7113372048006193,
+      "half_differences": {
+        "1925299:1": 0.005161155058121897,
+        "1925299:2": 0.001650668518504173,
+        "1996435:1": 0.006649288495130402,
+        "1996435:2": -0.001237689337914498
+      },
+      "halves_improved": 1,
+      "match_differences": {
+        "1925299": 0.0014037418331849997,
+        "1996435": 0.0008915492181116891
+      },
+      "matches_improved": 0,
+      "supported": false
+    },
+    {
+      "label": "alternative_contact_time",
+      "n": 417,
+      "forward": 88,
+      "log_loss_base": 0.5013481769092604,
+      "log_loss_pose": 0.4972880692004182,
+      "difference": -0.004060107708842115,
+      "interval": [
+        -0.0185152061910872,
+        0.011369938048576922
+      ],
+      "brier_base": 0.16242049012677112,
+      "brier_pose": 0.16048596410488483,
+      "auc_base": 0.6731141199226306,
+      "auc_pose": 0.6855484940591323,
+      "half_differences": {
+        "1925299:1": 0.006580591575435716,
+        "1925299:2": -0.004668107855996583,
+        "1996435:1": -0.009190614762901924,
+        "1996435:2": -0.008141421880137127
+      },
+      "halves_improved": 3,
+      "match_differences": {
+        "1925299": 0.019895276618044827,
+        "1996435": -0.007703002164979286
+      },
+      "matches_improved": 1,
+      "supported": false
+    },
+    {
+      "label": "without_one_touch",
+      "n": 1080,
+      "forward": 256,
+      "log_loss_base": 0.5021050986482756,
+      "log_loss_pose": 0.5007041109959677,
+      "difference": -0.0014009876523079134,
+      "interval": [
+        -0.006092792062856782,
+        0.003920894472015938
+      ],
+      "brier_base": 0.16610126596712924,
+      "brier_pose": 0.16483318510927272,
+      "auc_base": 0.6883959723907767,
+      "auc_pose": 0.6928663531553398,
+      "half_differences": {
+        "1925299:1": 3.0900887012047912e-06,
+        "1925299:2": -0.007792352587968875,
+        "1996435:1": 0.007903760927813438,
+        "1996435:2": -0.006827012542322534
+      },
+      "halves_improved": 2,
+      "match_differences": {
+        "1925299": -0.0037670303827712303,
+        "1996435": -0.003233180348480759
+      },
+      "matches_improved": 2,
+      "supported": false
+    },
+    {
+      "label": "passes_only",
+      "n": 1283,
+      "forward": 321,
+      "log_loss_base": 0.5050495600841411,
+      "log_loss_pose": 0.5013672533497514,
+      "difference": -0.0036823067343896053,
+      "interval": [
+        -0.00880789286137387,
+        0.0017492415343314004
+      ],
+      "brier_base": 0.16729633634818378,
+      "brier_pose": 0.16538200336959918,
+      "auc_base": 0.7045096858180969,
+      "auc_pose": 0.7106495424252434,
+      "half_differences": {
+        "1925299:1": 0.0032014910175728506,
+        "1925299:2": -0.010729606374088872,
+        "1996435:1": 5.070279514804274e-05,
+        "1996435:2": -0.008529494961689803
+      },
+      "halves_improved": 2,
+      "match_differences": {
+        "1925299": -0.0048615115550862025,
+        "1996435": -0.004654110582256706
+      },
+      "matches_improved": 2,
+      "supported": false
+    },
+    {
+      "label": "forward_within_30_degrees",
+      "n": 1362,
+      "forward": 214,
+      "log_loss_base": 0.3978300272656059,
+      "log_loss_pose": 0.39524573207156727,
+      "difference": -0.00258429519403859,
+      "interval": [
+        -0.006582288459312313,
+        0.0014032824414529899
+      ],
+      "brier_base": 0.12065194902639206,
+      "brier_pose": 0.11937652192005728,
+      "auc_base": 0.6977555439773355,
+      "auc_pose": 0.7048259467908431,
+      "half_differences": {
+        "1925299:1": -0.005240860543870235,
+        "1925299:2": -0.008466928690289425,
+        "1996435:1": 0.003887874799820695,
+        "1996435:2": -0.0006991760664739817
+      },
+      "halves_improved": 3,
+      "match_differences": {
+        "1925299": -0.0020324022204522368,
+        "1996435": -0.0015753628263856078
+      },
+      "matches_improved": 2,
+      "supported": false
+    },
+    {
+      "label": "forward_within_60_degrees",
+      "n": 1362,
+      "forward": 449,
+      "log_loss_base": 0.5681077122191269,
+      "log_loss_pose": 0.5605531224881793,
+      "difference": -0.007554589730947697,
+      "interval": [
+        -0.014191837956514276,
+        -0.0005872767837619759
+      ],
+      "brier_base": 0.1950238756515055,
+      "brier_pose": 0.19084603853125268,
+      "auc_base": 0.7066183340366934,
+      "auc_pose": 0.7205326672147184,
+      "half_differences": {
+        "1925299:1": -0.0025103296983216695,
+        "1925299:2": -0.015733714082975723,
+        "1996435:1": -0.0023008697862227185,
+        "1996435:2": -0.010739821280583766
+      },
+      "halves_improved": 4,
+      "match_differences": {
+        "1925299": -0.010324690970163253,
+        "1996435": -0.0101728739721277
+      },
+      "matches_improved": 2,
+      "supported": true
+    },
+    {
+      "label": "nearest_opponent_detected",
+      "n": 1356,
+      "forward": 319,
+      "log_loss_base": 0.4874531049120683,
+      "log_loss_pose": 0.4844617557424943,
+      "difference": -0.002991349169574045,
+      "interval": [
+        -0.007816331891200625,
+        0.0022254750400988598
+      ],
+      "brier_base": 0.1602128533804318,
+      "brier_pose": 0.15847782137438748,
+      "auc_base": 0.712566089182988,
+      "auc_pose": 0.7177957878253824,
+      "half_differences": {
+        "1925299:1": 0.001664704456800778,
+        "1925299:2": -0.011038973317779782,
+        "1996435:1": 0.0025856617952644953,
+        "1996435:2": -0.006312498864037632
+      },
+      "halves_improved": 2,
+      "match_differences": {
+        "1925299": -0.0035915689547798583,
+        "1996435": -0.003862460484367701
+      },
+      "matches_improved": 2,
+      "supported": false
+    }
+  ],
+  "secondaryTurn": [
+    {
+      "label": "turn_added_to_base",
+      "n": 1276,
+      "forward": 304,
+      "log_loss_base": 0.48588897064368436,
+      "log_loss_pose": 0.4826370335297099,
+      "difference": -0.0032519371139743897,
+      "interval": [
+        -0.008949952966853395,
+        0.002856352489269782
+      ],
+      "brier_base": 0.15949962902116877,
+      "brier_pose": 0.15785682824069314,
+      "auc_base": 0.7220394736842105,
+      "auc_pose": 0.7288282434481265,
+      "half_differences": {
+        "1925299:1": 0.0007414626330210166,
+        "1925299:2": -0.010709889662438845,
+        "1996435:1": 0.0023851999461205575,
+        "1996435:2": -0.006097823825668536
+      },
+      "halves_improved": 2,
+      "match_differences": {
+        "1925299": -0.0028023429582515174,
+        "1996435": -0.0019691168552932793
+      },
+      "matches_improved": 2,
+      "supported": false
+    },
+    {
+      "label": "turn_added_to_facing",
+      "n": 1276,
+      "forward": 304,
+      "log_loss_base": 0.48202398238809363,
+      "log_loss_pose": 0.4826370335297099,
+      "difference": 0.0006130511416163097,
+      "interval": [
+        -0.0002959186558959115,
+        0.0015783782289545256
+      ],
+      "brier_base": 0.15756649594428754,
+      "brier_pose": 0.15785682824069314,
+      "auc_base": 0.7297453703703703,
+      "auc_pose": 0.7288282434481265,
+      "half_differences": {
+        "1925299:1": 0.0016412891472366864,
+        "1925299:2": 0.0006249279269015491,
+        "1996435:1": 0.00032031531159768846,
+        "1996435:2": -0.00018107385658447782
+      },
+      "halves_improved": 1,
+      "match_differences": {
+        "1925299": 0.0018707555820509966,
+        "1996435": 0.0021401413417667684
+      },
+      "matches_improved": 0,
+      "supported": false
+    }
+  ],
+  "description": {
+    "facingByNearestOpponent": [
+      {
+        "opponentDistance": "under_2m",
+        "opponentSide": "opponent_behind",
+        "n": 27,
+        "facingQuartiles": [
+          52.142353513546404,
+          79.75199450902281,
+          116.0379608968594
+        ],
+        "bands": {
+          "toward_goal_under_60": 9,
+          "sideways_60_120": 12,
+          "toward_own_goal_over_120": 6
+        }
+      },
+      {
+        "opponentDistance": "under_2m",
+        "opponentSide": "opponent_goal_side",
+        "n": 54,
+        "facingQuartiles": [
+          95.39522810221037,
+          141.23901019960283,
+          162.40215923800577
+        ],
+        "bands": {
+          "toward_goal_under_60": 8,
+          "sideways_60_120": 11,
+          "toward_own_goal_over_120": 35
+        }
+      },
+      {
+        "opponentDistance": "2_to_5m",
+        "opponentSide": "opponent_behind",
+        "n": 96,
+        "facingQuartiles": [
+          76.24697490930053,
+          121.0931299360891,
+          152.17612692119198
+        ],
+        "bands": {
+          "toward_goal_under_60": 14,
+          "sideways_60_120": 33,
+          "toward_own_goal_over_120": 49
+        }
+      },
+      {
+        "opponentDistance": "2_to_5m",
+        "opponentSide": "opponent_goal_side",
+        "n": 291,
+        "facingQuartiles": [
+          47.23249309919,
+          90.00109759085319,
+          141.74522057090002
+        ],
+        "bands": {
+          "toward_goal_under_60": 91,
+          "sideways_60_120": 99,
+          "toward_own_goal_over_120": 101
+        }
+      },
+      {
+        "opponentDistance": "over_5m",
+        "opponentSide": "opponent_behind",
+        "n": 85,
+        "facingQuartiles": [
+          56.73005641638072,
+          85.29672059872881,
+          116.63912721153362
+        ],
+        "bands": {
+          "toward_goal_under_60": 24,
+          "sideways_60_120": 40,
+          "toward_own_goal_over_120": 21
+        }
+      },
+      {
+        "opponentDistance": "over_5m",
+        "opponentSide": "opponent_goal_side",
+        "n": 809,
+        "facingQuartiles": [
+          14.40606401528702,
+          34.67533967455813,
+          60.39625540000258
+        ],
+        "bands": {
+          "toward_goal_under_60": 604,
+          "sideways_60_120": 160,
+          "toward_own_goal_over_120": 45
+        }
+      }
+    ],
+    "unadjustedForwardByFacing": {
+      "toward_goal_under_60": {
+        "n": 750,
+        "forward": 214
+      },
+      "sideways_60_120": {
+        "n": 355,
+        "forward": 81
+      },
+      "toward_own_goal_over_120": {
+        "n": 257,
+        "forward": 26
+      }
+    },
+    "lineBreakingPasses": 231,
+    "passes": 1283
+  },
+  "examples": [
+    {
+      "band": "toward_goal_under_60",
+      "forwardPass": true,
+      "match": "1925299",
+      "eventId": "8_739",
+      "baseProbability": 0.20360436254473296,
+      "facing": 29.87068503511057
+    },
+    {
+      "band": "toward_goal_under_60",
+      "forwardPass": false,
+      "match": "1925299",
+      "eventId": "8_993",
+      "baseProbability": 0.20361554953314395,
+      "facing": 7.43037146044941
+    },
+    {
+      "band": "sideways_60_120",
+      "forwardPass": true,
+      "match": "1996435",
+      "eventId": "8_57",
+      "baseProbability": 0.20421992372023207,
+      "facing": 101.57703100348942
+    },
+    {
+      "band": "sideways_60_120",
+      "forwardPass": false,
+      "match": "1996435",
+      "eventId": "8_831",
+      "baseProbability": 0.20379938591257932,
+      "facing": 99.14974389726764
+    },
+    {
+      "band": "toward_own_goal_over_120",
+      "forwardPass": true,
+      "match": "1925299",
+      "eventId": "8_223",
+      "baseProbability": 0.20455141355733453,
+      "facing": 155.12788624884644
+    },
+    {
+      "band": "toward_own_goal_over_120",
+      "forwardPass": false,
+      "match": "1996435",
+      "eventId": "8_194",
+      "baseProbability": 0.20357121499853073,
+      "facing": 160.16293155723685
+    }
+  ]
+}
